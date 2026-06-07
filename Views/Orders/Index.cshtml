@@ -1,0 +1,38 @@
+﻿@model List<EcommerceWebsite.Models.Order>
+
+
+<div class="container mt-5">
+
+    <h2>All Orders</h2>
+
+    <table class="table table-bordered">
+
+        <tr>
+            <th>Id</th>
+            <th>Customer</th>
+            <th>Email</th>
+            <th>Address</th>
+            <th>Total Amount</th>
+            <th>Action</th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.CustomerName</td>
+                <td>@item.Email</td>
+                <td>@item.Address</td>
+                <td>$@item.TotalAmount</td>
+                <td>
+                    <a href="/Orders/Details/@item.Id"
+                       class="btn btn-primary btn-sm">
+                        View Details
+                    </a>
+                </td>
+            </tr>
+        }
+
+    </table>
+
+</div>

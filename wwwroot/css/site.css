@@ -1,0 +1,200 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+.hero-section {
+    height: 550px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('/images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    animation: zoomBanner 12s infinite alternate;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.45);
+    color: white;
+}
+.shop-btn {
+    background-color: #ec4899;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+}
+
+    .shop-btn:hover {
+        background-color: #db2777;
+        color: white;
+    }
+
+@keyframes zoomBanner {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+    .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.navbar-brand {
+    font-size: 28px;
+}
+
+
+.custom-navbar {
+    background-color: #ec4899;
+}
+
+    .custom-navbar .nav-link {
+        color: white !important;
+        font-weight: 500;
+    }
+
+        .custom-navbar .nav-link:hover {
+            color: #ffe4e6 !important;
+        }
+
+    .custom-navbar .navbar-brand {
+        color: white !important;
+        font-size: 28px;
+        font-weight: bold;
+    }
+.hero-section .btn {
+    background-color: #ec4899;
+    color: white;
+    border: none;
+}
+
+    .hero-section .btn:hover {
+        background-color: #db2777;
+    }
+.custom-footer {
+    background-color: #d6bfa7;
+    color: #1f2937;
+    padding: 30px;
+    margin-top: 50px;
+}
+.hero-features {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+    .hero-features span {
+        background: rgba(255,255,255,0.15);
+        padding: 10px 18px;
+        border-radius: 30px;
+        backdrop-filter: blur(5px);
+        color: white;
+        font-weight: 500;
+    }
+
+.category-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+ .category-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .category-card h1 {
+        font-size: 50px;
+    }
+
+.footer-custom {
+    background: #1e293b;
+    color: white;
+    padding: 50px 0 20px 0;
+}
+
+    .footer-custom h4 {
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    .footer-custom a {
+        color: #cbd5e1;
+        text-decoration: none;
+    }
+
+        .footer-custom a:hover {
+            color: white;
+        }
+
+    .footer-custom hr {
+        background: #475569;
+        margin-top: 30px;
+    }
+
+    

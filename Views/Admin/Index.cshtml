@@ -1,0 +1,71 @@
+﻿<div class="container mt-5">
+
+    <h1 class="text-center mb-4">
+        Admin Dashboard
+    </h1>
+
+    <div class="row mb-5">
+
+        <div class="col-md-3">
+            <div class="card bg-primary text-white shadow">
+                <div class="card-body text-center">
+                    <h2>@ViewBag.TotalProducts</h2>
+                    <h5>Total Products</h5>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-success text-white shadow">
+                <div class="card-body text-center">
+                    <h2>@ViewBag.TotalUsers</h2>
+                    <h5>Total Users</h5>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-warning text-dark shadow">
+                <div class="card-body text-center">
+                    <h2>@ViewBag.TotalOrders</h2>
+                    <h5>Total Orders</h5>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-danger text-white shadow">
+                <div class="card-body text-center">
+                    <h2>$@ViewBag.TotalRevenue</h2>
+                    <h5>Total Revenue</h5>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center">
+
+        <a href="/Product/Create"
+           class="btn btn-success m-2">
+            Add Product
+        </a>
+
+        <a href="/Product"
+           class="btn btn-primary m-2">
+            Manage Products
+        </a>
+
+        <a href="/Orders"
+           class="btn btn-warning m-2">
+            View Orders
+        </a>
+
+        <a href="/Account/Logout"
+           class="btn btn-danger m-2">
+            Logout
+        </a>
+
+    </div>
+
+</div>

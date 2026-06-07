@@ -1,0 +1,49 @@
+﻿@model List<EcommerceWebsite.Models.CartItem>
+@{
+    decimal total = Model.Sum(x => x.Price * x.Quantity);
+}
+
+<div class="container mt-5">
+
+    <h2>Your Cart</h2>
+
+    <table class="table">
+
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Action</th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ProductName</td>
+                <td>@item.Price</td>
+                <td>@item.Quantity</td>
+
+                <td>
+                    <a asp-action="Remove"
+                       asp-route-id="@item.Id"
+                       class="btn btn-danger btn-sm">
+                        Remove
+                    </a>
+                </td>
+            </tr>
+        }
+
+    </table>
+    <div class="mt-4">
+
+        <h3>
+            Total Amount: $@total
+        </h3>
+
+    </div>
+    <a class="btn btn-success mt-3"
+       href="/Checkout">
+        Proceed To Checkout
+    </a>
+
+</div>

@@ -1,0 +1,32 @@
+﻿@model EcommerceWebsite.Models.Order
+
+<div class="container mt-5">
+
+    <h2>Checkout</h2>
+
+    <form method="post">
+
+        <div class="mb-3">
+            <label>Name</label>
+            <input asp-for="CustomerName" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Email</label>
+            <input asp-for="Email" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label>Address</label>
+            <textarea asp-for="Address"
+                      class="form-control"></textarea>
+        </div>
+
+        <button type="submit"
+                class="btn btn-success">
+            Place Order
+        </button>
+
+    </form>
+
+</div>

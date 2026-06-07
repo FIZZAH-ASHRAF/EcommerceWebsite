@@ -1,0 +1,26 @@
+﻿@model List<EcommerceWebsite.Models.OrderDetail>
+
+<div class="container mt-5">
+
+    <h2>Order Details</h2>
+
+    <table class="table table-bordered">
+
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ProductName</td>
+                <td>$@item.Price</td>
+                <td>@item.Quantity</td>
+            </tr>
+        }
+
+    </table>
+
+</div>
